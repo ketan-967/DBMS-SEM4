@@ -1,0 +1,7 @@
+[2026-03-14 21:37:29] EXIT: MH 08 AZ1133 | Type: Motorcycle | Fee Collected: $100.00
+[2026-03-14 23:40:57] EXIT: MH 08 AC 2020 | Type: Motorcycle | Fee Collected: $100.00
+[2026-03-14 23:50:04] EXIT: GU 04 AC1004 | Type: Car | Fee Collected: $200.00
+[2026-03-14 23:50:56] EXIT: MH 08 AC1009 | Type: Heavy Vehicle | Fee Collected: $200.00
+[2026-03-14 23:52:23] EXIT: MH 07 AF7892 | Type: Motorcycle | Fee Collected: $100.00
+[2026-03-15 00:03:05] EXIT: MH 07 AF1003 | Type: Car | Fee Collected: $100.00
+[2026-03-15 00:10:14] EXIT: MH 08 AC5006 | Type: Motorcycle | Fee Collected: $100.00
